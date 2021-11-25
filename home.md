@@ -25,7 +25,7 @@ This use case has a REST API for the publication (sending) of the data by the co
 
 > [Event](publicacion/Event)
 
-- Information regarding the methods used to modify the information of a parking:
+- Information regarding the methods used to get or modify the information of a parking:
 
 > [Methods](publicacion/Methods)
 
