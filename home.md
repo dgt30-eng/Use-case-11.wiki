@@ -1,4 +1,4 @@
-Este caso de uso permite el envío por parte de los suministradores de la información en tiempo real de la disponibilidad plazas de aparcamiento. 
+This use case allows the delivery by the providers of real-time information on the availability of parking spaces.
 
 The platform has two different functionalities for the **publication (sending)** and for the **subscription (reception)** of information. The first is through a REST API and the second through a real-time MQTT service.
 
@@ -25,7 +25,7 @@ This use case has a REST API for the publication (sending) of the data by the co
 
 > [Event](publicacion/Event)
 
-- Information regarding the methods used to get or modify the information of a parking:
+- Information regarding the methods of this use case:
 
 > [Methods](publicacion/Methods)
 
