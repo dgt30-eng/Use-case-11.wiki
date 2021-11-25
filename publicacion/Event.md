@@ -19,8 +19,6 @@ The event is the main part of this data ingestion API. This event will update th
   ]
   ```
 
-**
-
 *** = Required field**
 
 - municipalityIneCode (integer): identifier of the municipality where the event is generated according to [INE](https://www.ine.es/daco/daco42/codmun/cod_provincia_estandar.htm)
