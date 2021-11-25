@@ -25,6 +25,10 @@ This use case has a REST API for the publication (sending) of the data by the co
 
 > [Event](publicacion/Event)
 
+- Information regarding the methods used to modify the information of a parking:
+
+> [Methods](publicacion/Methods)
+
 ## Subscription
 
 This use case also has a subscription service (reception) to the data for the companies that request it through the MQTT protocol. Below you can find the details of this:
