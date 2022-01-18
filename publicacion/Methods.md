@@ -47,8 +47,8 @@ The event is the main part of this data ingestion API. This event will update th
       {
       "municipalityIneCode":50297,
       "parkingId":1,
-      "freeCapacity":6,
-      "totalCapacity":5
+      "freeCapacity":5,
+      "totalCapacity":6
       }
   ]
   ```
