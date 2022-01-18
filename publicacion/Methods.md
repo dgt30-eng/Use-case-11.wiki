@@ -32,7 +32,7 @@ These *endpoints* are use case methods that have the aim of creating, getting in
 
 #### 
 
-## Update of a parking
+#### Update of a parking
 
 The event is the main part of this data ingestion API. This event will update the information regarding to parkings.
 
@@ -62,10 +62,8 @@ The event is the main part of this data ingestion API. This event will update th
 - freeCapacity (integer): free parking spaces
 
 - totalCapacity (integer): total parking capacity
-  
-  
 
-#### Obtain information about parkings in a municipalty
+#### Obtain information about parkings in a municipality
 
 - Method: GET
 
