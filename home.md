@@ -66,6 +66,8 @@ In addition, subscribers will also be able to access the following REST API publ
 
 > [Subscription methods](suscripcion/Methods)
 
+**Note:***The information that is being published in the development environment is a simulation with non-real information that changes throughout the day, so that the consumption interface can be tested.*
+
 ## Errors
 
 As stated above, all HTTP responses other than **200 – OK**, can be considered **invalid**. The format of the error response is like the following example:
