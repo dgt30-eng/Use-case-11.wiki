@@ -2,8 +2,10 @@
 
 **Publication**
 
-- [Event](publicacion/Event)
+- [Publication methods](publicacion/Methods)
 
-- [Methods](publicacion/Methods)
+**Suscription**
+
+- [Suscription methods](suscripcion/Methods)
 
 - [FAQ](publicacion/FAQ)
