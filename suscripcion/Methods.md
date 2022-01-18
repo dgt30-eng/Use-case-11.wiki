@@ -1,4 +1,4 @@
-#### Obtain information about parkings in a municipalty
+#### Obtain information about parkings in a municipality
 
 - Method: GET
 
