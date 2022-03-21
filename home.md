@@ -112,7 +112,14 @@ These errors will have three main categories:
   | 14   | There is an error in one or more elements                           |
   | 15   | Free capacity should not be greater than total capacity             |
   | 16   | Invalid GeoJson                                                     |
-  | 17   | GeoJson does not belong to municipality                             |
+  | 17   | GeoJson does not belong to municipality                                       |
+  | 18   | Timestamp can not be future                                                   |
+  | 19   | Day of week not valid. Allowed values: 'L','M','X','J','V','S','D'            |
+  | 20   | TimeTable should not have duplicated days                                     |
+  | 21   | Inconsistent time range: startTime should be before endTime                   |
+  | 22   | Inconsistent time range: there is a crossing schedule                         |
+  | 23   | There was an error when creating the Datex II file                            |
+  | 24   | There are no parkings in municipality or the provided INE code is not correct |
 
 In the case of getting an error *3 - Missing required property*, the response obtained will have a value in the message that will indicate the missing fields to send:
 
@@ -130,4 +137,4 @@ In the case of getting an error *3 - Missing required property*, the response ob
   
   | Code | Message        |
   | ---- | -------------- |
-  | 18   | Internal error |
+  | 25   | Internal error |
