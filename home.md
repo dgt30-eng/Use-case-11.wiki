@@ -37,7 +37,9 @@ The protocol supports a single messaging pattern, the **Publish-Subscribe** patt
 
 Subscription to the service of this use case must be through the topic:
 
-> usecase11/events
+> usecase11/free/{cityIne}
+
+The parameter **_cityIne_** is the identifier of the municipality where the event is generated according to the INE, it refers to the municipality in which the event takes place, therefore each municipality will have its own specific topic.
 
 In the topic, the events are published in JSON format. Here you can see an example:
 
