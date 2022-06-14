@@ -113,7 +113,7 @@ These errors will have three main categories:
   | 10   | Event is marked as expired by timestamp                             |
   | 11   | Missing request header                                              |
   | 12   | Access denied role                                                  |
-  | 13   | Unique key violated                                                 |
+  | 13   | Unique key violated. In the INE code XXX, the first parking Id available is YYY. |
   | 14   | There is an error in one or more elements                           |
   | 15   | Free capacity should not be greater than total capacity             |
   | 16   | Invalid GeoJson                                                     |
