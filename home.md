@@ -63,7 +63,7 @@ In the topic, the events are published in JSON format. Here you can see an examp
 
 - **timestamp** (date UTC): date and time in UTC format of the moment in which the car park was updated for the last time. It needs to not be a future timestamp with respect to the current UTC time. The date must end with the character 'Z' that marks that it is in UTC.
 
-See more information and a connection example [here](https://gitlab.cs.cmobility30.es/dgt3.0_eng/general/-/wikis/MQTT).
+See more information and a connection example [here](https://gitlab.devops.cmobility30.es/dgt3.0_eng/general/-/wikis/MQTT).
 
 In addition, subscribers will also be able to access the following REST API publication methods to obtain information:
 
