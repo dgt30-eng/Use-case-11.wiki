@@ -69,7 +69,7 @@ In addition, subscribers will also be able to access the following REST API publ
 
 - Information regarding the methods of this use case:
 
-> [Subscription methods](suscripcion/Methods)
+> [Subscription methods](Methods)
 
 **Note:** *The information that is being published in the development environment is a simulation with non-real information that changes throughout the day, so that the consumption interface can be tested.*
 
