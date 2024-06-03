@@ -2,10 +2,10 @@
 
 **Publication**
 
-- [Publication methods](publicacion/Methods)
+- [Publication methods](Publication-Methods)
 
 **Suscription**
 
-- [Suscription methods](suscripcion/Methods)
+- [Suscription methods](Subscription-Methods)
 
 - [FAQ](publicacion/FAQ)
