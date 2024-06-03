@@ -25,7 +25,7 @@ This use case has a REST API for the publication (sending) of the data by the co
 
 - Information regarding the event to be sent:
 
-> [Publication methods](Methods)
+> [Publication methods](Publication-Methods)
 
 ## Subscription
 
@@ -69,7 +69,7 @@ In addition, subscribers will also be able to access the following REST API publ
 
 - Information regarding the methods of this use case:
 
-> [Subscription methods](Methods)
+> [Subscription methods](Subscription-Methods)
 
 **Note:** *The information that is being published in the development environment is a simulation with non-real information that changes throughout the day, so that the consumption interface can be tested.*
 
