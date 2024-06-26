@@ -77,7 +77,6 @@
 - Response:
   
   ```json
-  [
       {
           
       "cityIne": 50297,
@@ -135,7 +134,6 @@
           ]
       }
   }
-  ]
   ```
   #### Obtain static information about parkings in a municipality in Datex II format
 
