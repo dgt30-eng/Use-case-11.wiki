@@ -11,7 +11,7 @@ Below are the URLs with which each functionality is accessed:
 | Mode         | URL                                                                        | Description                                                                                                            |
 | ------------ | -------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
 | Publication  | https://pre.cmobility30.es/use-case-11                                     | Client integration environment endpoint for publishing (certain publishing methods will be accessible for consumption) |
-| Subscription | [mqtt://mqtt.pre.cmobility30.es:8883](mqtt://mqtt.pre.cmobility30.es:8883) | Integration environment endpoint for subscription                                                                      |
+| Subscription | [mqtt://preproduction.cmobility30.es:8883](mqtt://preproduction.cmobility30.es:8883) | Integration environment endpoint for subscription                                                                      |
 
 The two functionalities are described below.
 
@@ -37,19 +37,17 @@ The protocol supports a single messaging pattern, the **Publish-Subscribe** patt
 
 Subscription to the service of this use case must be through the topic:
 
-> usecase11/free/{cityIne}
-
-The parameter **_cityIne_** is the identifier of the municipality where the event is generated according to the INE, it refers to the municipality in which the event takes place, therefore each municipality will have its own specific topic.
+> out_usecase11_free_capacity
 
 In the topic, the events are published in JSON format. Here you can see an example:
 
 ```json
 {
-    "cityIne":50297,
-    "parkingId":1,
-    "free":14,
-    "capacity":158,
-    "timestamp":"2021-03-15T13:34:00.000Z"
+    "cityIne": 50297,
+    "parkingId": 1,
+    "parkingName": "Test",
+    "free": 14,
+    "timestamp": "2021-03-15T13:34:00.000Z"
 }
 ```
 
@@ -57,9 +55,9 @@ In the topic, the events are published in JSON format. Here you can see an examp
 
 - **parkingId** (integer): parking identifier.
 
-- **free** (integer): number of free parking spaces.
+- **parkingName** (texto): parking name.
 
-- **capacity** (integer): total parking capacity.
+- **free** (integer): number of free parking spaces.
 
 - **timestamp** (date UTC): date and time in UTC format of the moment in which the car park was updated for the last time. It needs to not be a future timestamp with respect to the current UTC time. The date must end with the character 'Z' that marks that it is in UTC.
 
