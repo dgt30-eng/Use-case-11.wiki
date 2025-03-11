@@ -132,6 +132,34 @@ The event is the main part of this data ingestion API. This event will update th
   
   · **(*)timestamp**: Date of last update of the parking information.
 
+#### Update of the free spaces of a parking.
+
+The free spaces of a parking can be updated by providing the identifiers of the municipality and the parking (cityIne, parkingId, free).
+
+- Method: PUT
+
+- URL: {baseUrl}/v1/freeCapacity
+
+- Update the free spaces in a parking
+
+```json
+  [
+      {
+      "cityIne":50297,
+      "parkingId":1,
+      "free":58
+      }
+  ]
+  ```
+
+  **(*)= Required field**
+  
+  · **(*)cityIne**: Identifier of the municipality where the event is generated according to the INE.
+  
+  · **(*)parkingId**: Parking Identifier.
+  
+  · **free**: Free parking spaces.
+  
 #### Obtain information about parkings in a municipality
 
 - Method: GET
